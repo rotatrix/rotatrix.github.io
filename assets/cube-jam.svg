@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="sky" r="72%">
+      <stop stop-color="#171340"/><stop offset=".54" stop-color="#3134a2"/><stop offset="1" stop-color="#6287ff"/>
+    </radialGradient>
+    <g id="block" stroke="#101846" stroke-width="4">
+      <path fill="var(--top,#a6fff7)" d="M0 0 39-31H130L91 0Z"/>
+      <path fill="var(--side,#1280ba)" d="M91 0 130-31V60L91 91Z"/>
+      <rect fill="currentColor" width="91" height="91" rx="4"/>
+      <path d="M7 78V7H83" fill="none" stroke="white" stroke-opacity=".65" stroke-width="5"/>
+      <path d="M9 84H84V11" fill="none" stroke="#091566" stroke-opacity=".25" stroke-width="6"/>
+      <path d="M14 14H33V19H19V30H14Z" fill="white" stroke="none" opacity=".7"/>
+    </g>
+    <path id="star" fill="#fffddc" d="M0-17 3-4 14 0 3 4 0 17-3 4-14 0-3-4Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H640V360H0Z"/>
+  <g fill="none" stroke="#99cbff" stroke-width="2" opacity=".4" transform="rotate(-9 320 180)">
+    <path d="M-135-150H775V510H-135ZM0-52H640V412H0ZM88 12H552V348H88ZM146 54H494V306H146ZM188 84H452V276H188ZM218 106H422V254H218Z"/>
+    <path d="M-135-150 218 106M775-150 422 106M-135 510 218 254M775 510 422 254M-135 70 218 155M-135 290 218 205M775 70 422 155M775 290 422 205M168-150 286 106M472-150 354 106M168 510 286 254M472 510 354 254"/>
+  </g>
+  <g transform="translate(53 292) rotate(-17) scale(.71)" color="#ff6b94" style="--top:#ffbed0;--side:#ad3373">
+    <use href="#block" y="91"/><use href="#block" x="91" y="91"/><use href="#block" x="-91"/><use href="#block"/>
+  </g>
+  <g transform="translate(493 9) rotate(22) scale(.68)" color="#ffb13c" style="--top:#ffed8e;--side:#ed5d33">
+    <use href="#block"/><use href="#block" x="91"/><use href="#block" y="-91"/><use href="#block" x="91" y="-91"/>
+  </g>
+  <g transform="translate(322 189) rotate(11) scale(1.12) translate(-157 -72)" color="#25e0e3">
+    <use href="#block" x="91" y="91"/><use href="#block"/><use href="#block" x="91"/><use href="#block" x="182"/>
+  </g>
+  <use href="#star" x="103" y="111"/><use href="#star" x="481" y="276"/>
+  <use href="#star" transform="translate(533 246) scale(.5)"/><use href="#star" transform="translate(144 79) scale(.55)"/>
+  <use href="#star" transform="translate(185 304) scale(.62)"/>
+</svg>
