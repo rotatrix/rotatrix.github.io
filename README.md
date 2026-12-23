@@ -2,10 +2,8 @@
 
 [Play Cube Jam or Teapot Showdown](https://rotatrix.github.io/).
 
-GitHub Pages publishes the root of `main` as the organization site. The games
-are deployed separately from [cube-jam](https://github.com/rotatrix/cube-jam)
-and [teapot-showdown](https://github.com/rotatrix/teapot-showdown).
+GitHub Pages publishes the root of `main` as the organization site.
+[Cube Jam](https://cubejam.rotatrix.com/) runs on Cloudflare. [Teapot Showdown](https://github.com/rotatrix/teapot-showdown) deploys separately.
 
-Keep `cube-tube/` for links to the original game and Rotatrix setup. The
-redirects preserve query strings and forward setup links to the in-game dialog.
-Keep the old repository name unused so GitHub can redirect Git operations too.
+Keep `cube-jam/` and `cube-tube/` for existing game, setup and material studio links.
+The redirects preserve query strings and send setup links to the in-game dialog.
